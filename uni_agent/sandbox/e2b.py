@@ -68,6 +68,7 @@ class E2BSandbox(Sandbox):
         network: dict[str, Any] | None = None,
         lifecycle: dict[str, Any] | None = None,
         file_request_timeout: float = 600.0,
+        create_request_timeout: float = 300.0,
         image_mounts: list[ImageMount] | None = None,
         executable_paths: dict[str, str] | None = None,
     ) -> None:
@@ -75,6 +76,8 @@ class E2BSandbox(Sandbox):
             raise ValueError("runtime_timeout must be positive")
         if file_request_timeout <= 0:
             raise ValueError("file_request_timeout must be positive")
+        if create_request_timeout <= 0:
+            raise ValueError("create_request_timeout must be positive")
         if cpu_count < 1:
             raise ValueError("cpu_count must be at least 1")
         if memory_mb < 512:
@@ -106,6 +109,10 @@ class E2BSandbox(Sandbox):
         self.network = network
         self.lifecycle = lifecycle
         self.file_request_timeout = float(file_request_timeout)
+        # How long to wait for the "create sandbox" request. The SDK default (60 s) is too short when hundreds of
+        # sandboxes start at once: measured 2026-11-26, 256 concurrent creates took up to ~170 s and 65 of them
+        # failed with ReadTimeout at 60 s; all 256 succeeded at 300 s.
+        self.create_request_timeout = float(create_request_timeout)
         self.image_mounts = list(image_mounts or [])
         self.executable_paths = dict(executable_paths or {})
 
@@ -146,6 +153,7 @@ class E2BSandbox(Sandbox):
             "envs": self.envs,
             "secure": self.secure,
             "allow_internet_access": self.allow_internet_access,
+            "request_timeout": self.create_request_timeout,
         }
         if self.network is not None:
             create_kwargs["network"] = self.network

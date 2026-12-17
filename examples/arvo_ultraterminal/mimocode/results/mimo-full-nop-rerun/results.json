@@ -1,0 +1,1835 @@
+{
+  "summary": {
+    "data_path": "/home/chushi/nop/mimo_rerun52.parquet",
+    "model": "",
+    "rollouts_per_instance": 1,
+    "total_rollouts": 52,
+    "resolved": 3,
+    "wrong_answer": 2,
+    "timeout_or_error": 47,
+    "pass_rate": 0.05769230769230769,
+    "mean_reward": 0.057692307692307696,
+    "average_eval_execution_time": 8.29795571784668,
+    "wall_time": 74.46953344345093
+  },
+  "results": [
+    {
+      "instance_id": "mimo/format-code-task-000137",
+      "log_id": "external-0-0-af241b202d5a42e382797eb8459090c0",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.0129665930289775,
+      "eval_report": {
+        "trial_id": "4eca20d2-3710-47aa-ba9d-a5a89f69b29c",
+        "trial_name": "8751de5175834c0cb7574dc170874ff9",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-0-0-af241b202d5a42e382797eb8459090c0/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-0-0-af241b202d5a42e382797eb8459090c0/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-0-0-af241b202d5a42e382797eb8459090c0/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000137__b95785b3e286'",
+          "occurred_at": "2026-12-17T01:00:22.386374Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.297934Z",
+          "finished_at": "2026-12-17T01:00:24.403409Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.336877Z",
+            "finished_at": "2026-12-17T01:00:22.382435Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 8751de5175834c0cb7574dc170874ff9\nTask: format-code-task-000137\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 8751de5175834c0cb7574dc170874ff9\nTask: mimo-v2.6-rl/format-code-task-000137\nStarted: 2026-12-17 01:00:20.297934+00:00\nFinished: 2026-12-17 01:00:24.403409+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000137__b95785b3e286'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000137__b95785b3e286'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000263",
+      "log_id": "external-1-0-da64c79cc25a45adb89ae3a088ad3ba7",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.900566561031155,
+      "eval_report": {
+        "trial_id": "07914f01-d93c-492c-86f6-f3709b294bce",
+        "trial_name": "ec3801c47ace44eb8c0999f7d4f56220",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-1-0-da64c79cc25a45adb89ae3a088ad3ba7/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-1-0-da64c79cc25a45adb89ae3a088ad3ba7/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-1-0-da64c79cc25a45adb89ae3a088ad3ba7/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000263__bf9fdff33f67'",
+          "occurred_at": "2026-12-17T01:00:32.180003Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.231908Z",
+          "finished_at": "2026-12-17T01:00:34.198615Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.272101Z",
+            "finished_at": "2026-12-17T01:00:32.178221Z"
+          }
+        },
+        "stdout_tail": "Starting trial: ec3801c47ace44eb8c0999f7d4f56220\nTask: format-code-task-000263\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: ec3801c47ace44eb8c0999f7d4f56220\nTask: mimo-v2.6-rl/format-code-task-000263\nStarted: 2026-12-17 01:00:30.231908+00:00\nFinished: 2026-12-17 01:00:34.198615+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000263__bf9fdff33f67'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000263__bf9fdff33f67'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000264",
+      "log_id": "external-2-0-b0857be33eb54dd1b14103a81ca27a84",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.073780776001513,
+      "eval_report": {
+        "trial_id": "2117c891-e091-4010-b1e3-9398904dd31e",
+        "trial_name": "1a81cbea7b4e46989ea72191e16a136c",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-2-0-b0857be33eb54dd1b14103a81ca27a84/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-2-0-b0857be33eb54dd1b14103a81ca27a84/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-2-0-b0857be33eb54dd1b14103a81ca27a84/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000264__2b39afe6b57f'",
+          "occurred_at": "2026-12-17T01:00:22.446480Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.293459Z",
+          "finished_at": "2026-12-17T01:00:24.462573Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.329643Z",
+            "finished_at": "2026-12-17T01:00:22.442574Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 1a81cbea7b4e46989ea72191e16a136c\nTask: format-code-task-000264\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 1a81cbea7b4e46989ea72191e16a136c\nTask: mimo-v2.6-rl/format-code-task-000264\nStarted: 2026-12-17 01:00:20.293459+00:00\nFinished: 2026-12-17 01:00:24.462573+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000264__2b39afe6b57f'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000264__2b39afe6b57f'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000417",
+      "log_id": "external-3-0-9ca23c84925a4607b2294051e0d55e1b",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": true,
+      "eval_execution_time": 61.08460504806135,
+      "eval_report": {
+        "trial_id": "39c765d5-ab91-4f6a-8d5e-f6c6445f37c0",
+        "trial_name": "be0de3d0eeda4ca7b60abf5e694208b5",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-3-0-9ca23c84925a4607b2294051e0d55e1b/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-3-0-9ca23c84925a4607b2294051e0d55e1b/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-3-0-9ca23c84925a4607b2294051e0d55e1b/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": {
+          "reward": 0.0
+        },
+        "exception": null,
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.381057Z",
+          "finished_at": "2026-12-17T01:01:25.568803Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.419385Z",
+            "finished_at": "2026-12-17T01:00:27.768271Z"
+          },
+          "agent_setup": {
+            "started_at": "2026-12-17T01:00:30.723067Z",
+            "finished_at": "2026-12-17T01:00:30.723160Z"
+          },
+          "agent_execution": {
+            "started_at": "2026-12-17T01:00:30.723255Z",
+            "finished_at": "2026-12-17T01:00:31.237572Z"
+          },
+          "verifier": {
+            "started_at": "2026-12-17T01:00:31.982266Z",
+            "finished_at": "2026-12-17T01:01:25.278428Z"
+          }
+        },
+        "stdout_tail": "Starting trial: be0de3d0eeda4ca7b60abf5e694208b5\nTask: format-code-task-000417\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: be0de3d0eeda4ca7b60abf5e694208b5\nTask: mimo-v2.6-rl/format-code-task-000417\nStarted: 2026-12-17 01:00:25.381057+00:00\nFinished: 2026-12-17 01:01:25.568803+00:00\nRewards: {'reward': 0.0}\n",
+        "stderr_tail": "",
+        "error": null
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000444",
+      "log_id": "external-4-0-b322c03ac07f4150872de185bb764238",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": true,
+      "eval_execution_time": 52.77081875503063,
+      "eval_report": {
+        "trial_id": "43b53ba8-639d-4776-8264-3c0cd054f6e3",
+        "trial_name": "127ee2b719744711a7569259346651e7",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-4-0-b322c03ac07f4150872de185bb764238/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-4-0-b322c03ac07f4150872de185bb764238/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-4-0-b322c03ac07f4150872de185bb764238/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": {
+          "reward": 0.0
+        },
+        "exception": null,
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.310136Z",
+          "finished_at": "2026-12-17T01:01:12.150791Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.343951Z",
+            "finished_at": "2026-12-17T01:00:23.409630Z"
+          },
+          "agent_setup": {
+            "started_at": "2026-12-17T01:00:25.571844Z",
+            "finished_at": "2026-12-17T01:00:25.571940Z"
+          },
+          "agent_execution": {
+            "started_at": "2026-12-17T01:00:25.572035Z",
+            "finished_at": "2026-12-17T01:00:26.077718Z"
+          },
+          "verifier": {
+            "started_at": "2026-12-17T01:00:26.845646Z",
+            "finished_at": "2026-12-17T01:01:11.865639Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 127ee2b719744711a7569259346651e7\nTask: format-code-task-000444\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 127ee2b719744711a7569259346651e7\nTask: mimo-v2.6-rl/format-code-task-000444\nStarted: 2026-12-17 01:00:20.310136+00:00\nFinished: 2026-12-17 01:01:12.150791+00:00\nRewards: {'reward': 0.0}\n",
+        "stderr_tail": "",
+        "error": null
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000559",
+      "log_id": "external-5-0-e9f10d3867844dd6bc05ab610eee4214",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8644880700157955,
+      "eval_report": {
+        "trial_id": "3056071b-2254-4e13-8daa-816b49a508a7",
+        "trial_name": "ab2e789e8a6e4ccf9069c65fa898b0ae",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-5-0-e9f10d3867844dd6bc05ab610eee4214/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-5-0-e9f10d3867844dd6bc05ab610eee4214/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-5-0-e9f10d3867844dd6bc05ab610eee4214/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000559__fbb8827adb69'",
+          "occurred_at": "2026-12-17T01:00:27.337279Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.421340Z",
+          "finished_at": "2026-12-17T01:00:29.355308Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.456922Z",
+            "finished_at": "2026-12-17T01:00:27.333386Z"
+          }
+        },
+        "stdout_tail": "Starting trial: ab2e789e8a6e4ccf9069c65fa898b0ae\nTask: format-code-task-000559\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: ab2e789e8a6e4ccf9069c65fa898b0ae\nTask: mimo-v2.6-rl/format-code-task-000559\nStarted: 2026-12-17 01:00:25.421340+00:00\nFinished: 2026-12-17 01:00:29.355308+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000559__fbb8827adb69'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000559__fbb8827adb69'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000613",
+      "log_id": "external-6-0-b7689eb42bc4409480217b4f7ea08fbf",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.118120753089897,
+      "eval_report": {
+        "trial_id": "f588c8fa-bc8d-43f2-8983-3c33bcdbdefb",
+        "trial_name": "e3bf15c2fdb446dc9c49519dc5a1fdde",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-6-0-b7689eb42bc4409480217b4f7ea08fbf/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-6-0-b7689eb42bc4409480217b4f7ea08fbf/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-6-0-b7689eb42bc4409480217b4f7ea08fbf/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000613__cae86e16893a'",
+          "occurred_at": "2026-12-17T01:00:32.491897Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.293340Z",
+          "finished_at": "2026-12-17T01:00:34.507068Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.326704Z",
+            "finished_at": "2026-12-17T01:00:32.487908Z"
+          }
+        },
+        "stdout_tail": "Starting trial: e3bf15c2fdb446dc9c49519dc5a1fdde\nTask: format-code-task-000613\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: e3bf15c2fdb446dc9c49519dc5a1fdde\nTask: mimo-v2.6-rl/format-code-task-000613\nStarted: 2026-12-17 01:00:30.293340+00:00\nFinished: 2026-12-17 01:00:34.507068+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000613__cae86e16893a'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000613__cae86e16893a'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000614",
+      "log_id": "external-7-0-5ec7e5e5ccc541629cd902d898748dc4",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.898474112036638,
+      "eval_report": {
+        "trial_id": "df4960b5-2475-41e4-b370-32dce6c78cf1",
+        "trial_name": "83cf9e8e232f4e4fbce9610fd39d4130",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-7-0-5ec7e5e5ccc541629cd902d898748dc4/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-7-0-5ec7e5e5ccc541629cd902d898748dc4/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-7-0-5ec7e5e5ccc541629cd902d898748dc4/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000614__e06f67f86079'",
+          "occurred_at": "2026-12-17T01:00:27.320085Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.387454Z",
+          "finished_at": "2026-12-17T01:00:29.336881Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.424474Z",
+            "finished_at": "2026-12-17T01:00:27.316019Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 83cf9e8e232f4e4fbce9610fd39d4130\nTask: format-code-task-000614\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 83cf9e8e232f4e4fbce9610fd39d4130\nTask: mimo-v2.6-rl/format-code-task-000614\nStarted: 2026-12-17 01:00:25.387454+00:00\nFinished: 2026-12-17 01:00:29.336881+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000614__e06f67f86079'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000614__e06f67f86079'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000697",
+      "log_id": "external-8-0-777a06f1a17e476683b7ede49d218dee",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.869547200971283,
+      "eval_report": {
+        "trial_id": "dffacb47-010e-40a3-9d78-e9cc7c5d8b36",
+        "trial_name": "c13f1697e0a14a888f07e79d4bf4c5e5",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-8-0-777a06f1a17e476683b7ede49d218dee/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-8-0-777a06f1a17e476683b7ede49d218dee/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-8-0-777a06f1a17e476683b7ede49d218dee/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000697__63ab59c42b0a'",
+          "occurred_at": "2026-12-17T01:00:27.385086Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.438180Z",
+          "finished_at": "2026-12-17T01:00:29.401645Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.479176Z",
+            "finished_at": "2026-12-17T01:00:27.381866Z"
+          }
+        },
+        "stdout_tail": "Starting trial: c13f1697e0a14a888f07e79d4bf4c5e5\nTask: format-code-task-000697\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: c13f1697e0a14a888f07e79d4bf4c5e5\nTask: mimo-v2.6-rl/format-code-task-000697\nStarted: 2026-12-17 01:00:25.438180+00:00\nFinished: 2026-12-17 01:00:29.401645+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000697__63ab59c42b0a'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000697__63ab59c42b0a'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000744",
+      "log_id": "external-9-0-92c2f529d2314923a63b92ae0ef08ba5",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.116488052997738,
+      "eval_report": {
+        "trial_id": "4bbab68d-5028-4e55-8f66-36078f9eb3d9",
+        "trial_name": "4ca210a327a04da58ad34a94d2534545",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-9-0-92c2f529d2314923a63b92ae0ef08ba5/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-9-0-92c2f529d2314923a63b92ae0ef08ba5/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-9-0-92c2f529d2314923a63b92ae0ef08ba5/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000744__853451cbaebe'",
+          "occurred_at": "2026-12-17T01:00:22.500166Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.315510Z",
+          "finished_at": "2026-12-17T01:00:24.518321Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.349265Z",
+            "finished_at": "2026-12-17T01:00:22.496198Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 4ca210a327a04da58ad34a94d2534545\nTask: format-code-task-000744\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 4ca210a327a04da58ad34a94d2534545\nTask: mimo-v2.6-rl/format-code-task-000744\nStarted: 2026-12-17 01:00:20.315510+00:00\nFinished: 2026-12-17 01:00:24.518321+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000744__853451cbaebe'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000744__853451cbaebe'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000751",
+      "log_id": "external-10-0-7afc91a78d4341aeb68239e85ff9730a",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.883888078038581,
+      "eval_report": {
+        "trial_id": "3b9313b5-cbe0-421c-ac38-c822fd264f06",
+        "trial_name": "b1dde03c6285480a9746c3bda1b83fa9",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-10-0-7afc91a78d4341aeb68239e85ff9730a/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-10-0-7afc91a78d4341aeb68239e85ff9730a/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-10-0-7afc91a78d4341aeb68239e85ff9730a/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000751__45655115609e'",
+          "occurred_at": "2026-12-17T01:00:27.266104Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.328607Z",
+          "finished_at": "2026-12-17T01:00:29.283136Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.371433Z",
+            "finished_at": "2026-12-17T01:00:27.262169Z"
+          }
+        },
+        "stdout_tail": "Starting trial: b1dde03c6285480a9746c3bda1b83fa9\nTask: format-code-task-000751\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: b1dde03c6285480a9746c3bda1b83fa9\nTask: mimo-v2.6-rl/format-code-task-000751\nStarted: 2026-12-17 01:00:25.328607+00:00\nFinished: 2026-12-17 01:00:29.283136+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000751__45655115609e'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000751__45655115609e'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000804",
+      "log_id": "external-11-0-65b480c819cb43f8b297d47bec000259",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.107748401002027,
+      "eval_report": {
+        "trial_id": "4f05ff91-8a63-4e27-b49b-1c2912855198",
+        "trial_name": "e7202b25f87d4d7ea445be99a6aa46d1",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-11-0-65b480c819cb43f8b297d47bec000259/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-11-0-65b480c819cb43f8b297d47bec000259/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-11-0-65b480c819cb43f8b297d47bec000259/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000804__a470d0faf277'",
+          "occurred_at": "2026-12-17T01:00:22.464072Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.325584Z",
+          "finished_at": "2026-12-17T01:00:24.479280Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.358831Z",
+            "finished_at": "2026-12-17T01:00:22.460071Z"
+          }
+        },
+        "stdout_tail": "Starting trial: e7202b25f87d4d7ea445be99a6aa46d1\nTask: format-code-task-000804\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: e7202b25f87d4d7ea445be99a6aa46d1\nTask: mimo-v2.6-rl/format-code-task-000804\nStarted: 2026-12-17 01:00:20.325584+00:00\nFinished: 2026-12-17 01:00:24.479280+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000804__a470d0faf277'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000804__a470d0faf277'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000809",
+      "log_id": "external-12-0-3c6bc446061840f096e670741c68674a",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8530932440189645,
+      "eval_report": {
+        "trial_id": "ca287e6e-d5ca-4286-85e3-f3cdb0a1187a",
+        "trial_name": "7dc8f5c4248e46b3a763233993d54926",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-12-0-3c6bc446061840f096e670741c68674a/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-12-0-3c6bc446061840f096e670741c68674a/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-12-0-3c6bc446061840f096e670741c68674a/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000809__a7d13dc0bc31'",
+          "occurred_at": "2026-12-17T01:00:32.426101Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.488635Z",
+          "finished_at": "2026-12-17T01:00:34.442240Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.528678Z",
+            "finished_at": "2026-12-17T01:00:32.422110Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 7dc8f5c4248e46b3a763233993d54926\nTask: format-code-task-000809\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 7dc8f5c4248e46b3a763233993d54926\nTask: mimo-v2.6-rl/format-code-task-000809\nStarted: 2026-12-17 01:00:30.488635+00:00\nFinished: 2026-12-17 01:00:34.442240+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000809__a7d13dc0bc31'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000809__a7d13dc0bc31'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000824",
+      "log_id": "external-13-0-799bb0e652124275b223e4434d28e2cc",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.817700161016546,
+      "eval_report": {
+        "trial_id": "79bb7d16-3f2d-4f64-bdee-392d1897fd0f",
+        "trial_name": "428d79086b144c42aa081d6ad1081a16",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-13-0-799bb0e652124275b223e4434d28e2cc/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-13-0-799bb0e652124275b223e4434d28e2cc/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-13-0-799bb0e652124275b223e4434d28e2cc/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000824__eeab79521d9a'",
+          "occurred_at": "2026-12-17T01:00:32.200463Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.284790Z",
+          "finished_at": "2026-12-17T01:00:34.217705Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.320467Z",
+            "finished_at": "2026-12-17T01:00:32.198660Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 428d79086b144c42aa081d6ad1081a16\nTask: format-code-task-000824\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 428d79086b144c42aa081d6ad1081a16\nTask: mimo-v2.6-rl/format-code-task-000824\nStarted: 2026-12-17 01:00:30.284790+00:00\nFinished: 2026-12-17 01:00:34.217705+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000824__eeab79521d9a'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000824__eeab79521d9a'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000835",
+      "log_id": "external-14-0-6201371c8f5b4eb8bb7b5655f07455ec",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.310136407963,
+      "eval_report": {
+        "trial_id": "9ac7d959-7146-4eb6-a521-bc580f79a67a",
+        "trial_name": "5e17f802b85a47ec8fb3a16b95ca4933",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-14-0-6201371c8f5b4eb8bb7b5655f07455ec/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-14-0-6201371c8f5b4eb8bb7b5655f07455ec/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-14-0-6201371c8f5b4eb8bb7b5655f07455ec/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000835__2d0ad3a232be'",
+          "occurred_at": "2026-12-17T01:00:22.692484Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.303043Z",
+          "finished_at": "2026-12-17T01:00:24.706126Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.339425Z",
+            "finished_at": "2026-12-17T01:00:22.688606Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 5e17f802b85a47ec8fb3a16b95ca4933\nTask: format-code-task-000835\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 5e17f802b85a47ec8fb3a16b95ca4933\nTask: mimo-v2.6-rl/format-code-task-000835\nStarted: 2026-12-17 01:00:20.303043+00:00\nFinished: 2026-12-17 01:00:24.706126+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000835__2d0ad3a232be'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000835__2d0ad3a232be'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000908",
+      "log_id": "external-15-0-0aa6ae33641643cea2d97e11c5abee37",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.144143317011185,
+      "eval_report": {
+        "trial_id": "8779998b-e09a-47df-96e4-3fe73db194e2",
+        "trial_name": "45c9715e3e9148ff9b97ff6b2caefc18",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-15-0-0aa6ae33641643cea2d97e11c5abee37/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-15-0-0aa6ae33641643cea2d97e11c5abee37/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-15-0-0aa6ae33641643cea2d97e11c5abee37/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000908__22c09f6cc3fc'",
+          "occurred_at": "2026-12-17T01:00:32.509270Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.302097Z",
+          "finished_at": "2026-12-17T01:00:34.524197Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.339230Z",
+            "finished_at": "2026-12-17T01:00:32.505292Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 45c9715e3e9148ff9b97ff6b2caefc18\nTask: format-code-task-000908\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 45c9715e3e9148ff9b97ff6b2caefc18\nTask: mimo-v2.6-rl/format-code-task-000908\nStarted: 2026-12-17 01:00:30.302097+00:00\nFinished: 2026-12-17 01:00:34.524197+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000908__22c09f6cc3fc'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000908__22c09f6cc3fc'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000945",
+      "log_id": "external-16-0-c7325ee64c03482db51a4279bb5efacb",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8448466409463435,
+      "eval_report": {
+        "trial_id": "b473f256-6874-4ced-92ee-8bbc5a508168",
+        "trial_name": "fc196b46de8a42508aa6c4ad315bb904",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-16-0-c7325ee64c03482db51a4279bb5efacb/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-16-0-c7325ee64c03482db51a4279bb5efacb/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-16-0-c7325ee64c03482db51a4279bb5efacb/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000945__63fa6d91f10a'",
+          "occurred_at": "2026-12-17T01:00:27.306920Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.383327Z",
+          "finished_at": "2026-12-17T01:00:29.324315Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.419265Z",
+            "finished_at": "2026-12-17T01:00:27.302989Z"
+          }
+        },
+        "stdout_tail": "Starting trial: fc196b46de8a42508aa6c4ad315bb904\nTask: format-code-task-000945\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: fc196b46de8a42508aa6c4ad315bb904\nTask: mimo-v2.6-rl/format-code-task-000945\nStarted: 2026-12-17 01:00:25.383327+00:00\nFinished: 2026-12-17 01:00:29.324315+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000945__63fa6d91f10a'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000945__63fa6d91f10a'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000954",
+      "log_id": "external-17-0-7ad63f3bab39482296fb0ab13b4d0a57",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.853254355955869,
+      "eval_report": {
+        "trial_id": "59826475-d86c-4c34-a765-9bfa18965159",
+        "trial_name": "97612da557e24eb5843ec022a46a504b",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-17-0-7ad63f3bab39482296fb0ab13b4d0a57/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-17-0-7ad63f3bab39482296fb0ab13b4d0a57/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-17-0-7ad63f3bab39482296fb0ab13b4d0a57/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000954__cc7d8950704c'",
+          "occurred_at": "2026-12-17T01:00:27.348725Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.418432Z",
+          "finished_at": "2026-12-17T01:00:29.363414Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.451955Z",
+            "finished_at": "2026-12-17T01:00:27.344814Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 97612da557e24eb5843ec022a46a504b\nTask: format-code-task-000954\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 97612da557e24eb5843ec022a46a504b\nTask: mimo-v2.6-rl/format-code-task-000954\nStarted: 2026-12-17 01:00:25.418432+00:00\nFinished: 2026-12-17 01:00:29.363414+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000954__cc7d8950704c'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000954__cc7d8950704c'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-000998",
+      "log_id": "external-18-0-bda20a32b69441a1b092443a74971485",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.868193099042401,
+      "eval_report": {
+        "trial_id": "10899a32-b8cc-429c-b0b8-cd4b96bebf67",
+        "trial_name": "531da11362f74673832233aa192a57e8",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-18-0-bda20a32b69441a1b092443a74971485/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-18-0-bda20a32b69441a1b092443a74971485/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-18-0-bda20a32b69441a1b092443a74971485/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-000998__930c750e89c0'",
+          "occurred_at": "2026-12-17T01:00:32.143657Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.206995Z",
+          "finished_at": "2026-12-17T01:00:34.159404Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.245244Z",
+            "finished_at": "2026-12-17T01:00:32.139768Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 531da11362f74673832233aa192a57e8\nTask: format-code-task-000998\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 531da11362f74673832233aa192a57e8\nTask: mimo-v2.6-rl/format-code-task-000998\nStarted: 2026-12-17 01:00:30.206995+00:00\nFinished: 2026-12-17 01:00:34.159404+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-000998__930c750e89c0'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-000998__930c750e89c0'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001179",
+      "log_id": "external-19-0-b5f6dfd5fc644c5a890e9a5d4449556f",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.835502590984106,
+      "eval_report": {
+        "trial_id": "9dbcc9fb-dace-49d6-a940-a8cd610b2684",
+        "trial_name": "2e67145e2fd248cdaf2b32707b97ee28",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-19-0-b5f6dfd5fc644c5a890e9a5d4449556f/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-19-0-b5f6dfd5fc644c5a890e9a5d4449556f/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-19-0-b5f6dfd5fc644c5a890e9a5d4449556f/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001179__7748398818b3'",
+          "occurred_at": "2026-12-17T01:00:32.199035Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:30.269132Z",
+          "finished_at": "2026-12-17T01:00:34.214945Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:30.304465Z",
+            "finished_at": "2026-12-17T01:00:32.197266Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 2e67145e2fd248cdaf2b32707b97ee28\nTask: format-code-task-001179\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 2e67145e2fd248cdaf2b32707b97ee28\nTask: mimo-v2.6-rl/format-code-task-001179\nStarted: 2026-12-17 01:00:30.269132+00:00\nFinished: 2026-12-17 01:00:34.214945+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001179__7748398818b3'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001179__7748398818b3'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001188",
+      "log_id": "external-20-0-6f27a9c2f10844428c087b8a8ea666f7",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.103282170020975,
+      "eval_report": {
+        "trial_id": "7f8a1ce2-a990-4f2f-8a06-2d6ee9751bd7",
+        "trial_name": "70655c2796be4dd69e54ee2b03ae90e5",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-20-0-6f27a9c2f10844428c087b8a8ea666f7/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-20-0-6f27a9c2f10844428c087b8a8ea666f7/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-20-0-6f27a9c2f10844428c087b8a8ea666f7/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001188__1f3d5664a2b3'",
+          "occurred_at": "2026-12-17T01:00:22.472054Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.313589Z",
+          "finished_at": "2026-12-17T01:00:24.490139Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.353070Z",
+            "finished_at": "2026-12-17T01:00:22.468241Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 70655c2796be4dd69e54ee2b03ae90e5\nTask: format-code-task-001188\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 70655c2796be4dd69e54ee2b03ae90e5\nTask: mimo-v2.6-rl/format-code-task-001188\nStarted: 2026-12-17 01:00:20.313589+00:00\nFinished: 2026-12-17 01:00:24.490139+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001188__1f3d5664a2b3'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001188__1f3d5664a2b3'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001225",
+      "log_id": "external-21-0-5c8d719aae1944f18bd0e4dbf08632dd",
+      "reward": 1.0,
+      "resolved": true,
+      "eval_completed": true,
+      "eval_execution_time": 13.356851855060086,
+      "eval_report": {
+        "trial_id": "ffdba02c-cb2a-42e0-bb1f-1e1c72bf5b67",
+        "trial_name": "2e4ce9f9b52e4402bedaa619a06a2b65",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-21-0-5c8d719aae1944f18bd0e4dbf08632dd/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-21-0-5c8d719aae1944f18bd0e4dbf08632dd/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-21-0-5c8d719aae1944f18bd0e4dbf08632dd/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": {
+          "reward": 1.0
+        },
+        "exception": null,
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.274648Z",
+          "finished_at": "2026-12-17T01:00:32.743585Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.312974Z",
+            "finished_at": "2026-12-17T01:00:22.528236Z"
+          },
+          "agent_setup": {
+            "started_at": "2026-12-17T01:00:23.705458Z",
+            "finished_at": "2026-12-17T01:00:23.705556Z"
+          },
+          "agent_execution": {
+            "started_at": "2026-12-17T01:00:23.705652Z",
+            "finished_at": "2026-12-17T01:00:24.216437Z"
+          },
+          "verifier": {
+            "started_at": "2026-12-17T01:00:24.948908Z",
+            "finished_at": "2026-12-17T01:00:32.454607Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 2e4ce9f9b52e4402bedaa619a06a2b65\nTask: format-code-task-001225\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 2e4ce9f9b52e4402bedaa619a06a2b65\nTask: mimo-v2.6-rl/format-code-task-001225\nStarted: 2026-12-17 01:00:20.274648+00:00\nFinished: 2026-12-17 01:00:32.743585+00:00\nRewards: {'reward': 1.0}\n",
+        "stderr_tail": "",
+        "error": null
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001277",
+      "log_id": "external-22-0-7a95efef264b440f9d9c2da8608aace6",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.105336060980335,
+      "eval_report": {
+        "trial_id": "a8120135-b670-4b9a-969a-3f2b2eb5fa12",
+        "trial_name": "5da65156e0564afc8c6d1a69334f6b57",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-22-0-7a95efef264b440f9d9c2da8608aace6/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-22-0-7a95efef264b440f9d9c2da8608aace6/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-22-0-7a95efef264b440f9d9c2da8608aace6/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001277__9a071f1b5f3e'",
+          "occurred_at": "2026-12-17T01:00:22.441167Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.274923Z",
+          "finished_at": "2026-12-17T01:00:24.454273Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.318469Z",
+            "finished_at": "2026-12-17T01:00:22.437286Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 5da65156e0564afc8c6d1a69334f6b57\nTask: format-code-task-001277\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 5da65156e0564afc8c6d1a69334f6b57\nTask: mimo-v2.6-rl/format-code-task-001277\nStarted: 2026-12-17 01:00:20.274923+00:00\nFinished: 2026-12-17 01:00:24.454273+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001277__9a071f1b5f3e'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001277__9a071f1b5f3e'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001302",
+      "log_id": "external-23-0-cf487c074a5941a3a036688991646294",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 5.06048969598487,
+      "eval_report": {
+        "trial_id": "0333b65e-8690-4b1c-93ab-ee0aaee0a61d",
+        "trial_name": "fc5ca813bea74966a071f55cb6519621",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-23-0-cf487c074a5941a3a036688991646294/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-23-0-cf487c074a5941a3a036688991646294/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-23-0-cf487c074a5941a3a036688991646294/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001302__cd76e26c3ae2'",
+          "occurred_at": "2026-12-17T01:00:22.428755Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:20.306760Z",
+          "finished_at": "2026-12-17T01:00:24.439452Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:20.343365Z",
+            "finished_at": "2026-12-17T01:00:22.424756Z"
+          }
+        },
+        "stdout_tail": "Starting trial: fc5ca813bea74966a071f55cb6519621\nTask: format-code-task-001302\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: fc5ca813bea74966a071f55cb6519621\nTask: mimo-v2.6-rl/format-code-task-001302\nStarted: 2026-12-17 01:00:20.306760+00:00\nFinished: 2026-12-17 01:00:24.439452+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001302__cd76e26c3ae2'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001302__cd76e26c3ae2'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001314",
+      "log_id": "external-24-0-274a852752af4b31a59fc3a50a5d87ff",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.861990492907353,
+      "eval_report": {
+        "trial_id": "4dca9838-ec71-464d-8065-43f38a7c5ae0",
+        "trial_name": "a4bbde9eb3f84244a716ade9a3e818c6",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-24-0-274a852752af4b31a59fc3a50a5d87ff/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-24-0-274a852752af4b31a59fc3a50a5d87ff/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-24-0-274a852752af4b31a59fc3a50a5d87ff/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001314__64e0559931eb'",
+          "occurred_at": "2026-12-17T01:00:27.562366Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:25.622214Z",
+          "finished_at": "2026-12-17T01:00:29.580578Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:25.664606Z",
+            "finished_at": "2026-12-17T01:00:27.558395Z"
+          }
+        },
+        "stdout_tail": "Starting trial: a4bbde9eb3f84244a716ade9a3e818c6\nTask: format-code-task-001314\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: a4bbde9eb3f84244a716ade9a3e818c6\nTask: mimo-v2.6-rl/format-code-task-001314\nStarted: 2026-12-17 01:00:25.622214+00:00\nFinished: 2026-12-17 01:00:29.580578+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001314__64e0559931eb'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001314__64e0559931eb'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001382",
+      "log_id": "external-25-0-e9aac1f5eab546e989553e20dc448c4d",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.856864821980707,
+      "eval_report": {
+        "trial_id": "44f5b1fa-0c8a-4580-b88a-2534bf381fd0",
+        "trial_name": "2cb6f370a8034c3f9b55802c1aca2214",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-25-0-e9aac1f5eab546e989553e20dc448c4d/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-25-0-e9aac1f5eab546e989553e20dc448c4d/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-25-0-e9aac1f5eab546e989553e20dc448c4d/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001382__396bb3f05e33'",
+          "occurred_at": "2026-12-17T01:00:35.582828Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:33.641270Z",
+          "finished_at": "2026-12-17T01:00:37.599127Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:33.683768Z",
+            "finished_at": "2026-12-17T01:00:35.578882Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 2cb6f370a8034c3f9b55802c1aca2214\nTask: format-code-task-001382\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 2cb6f370a8034c3f9b55802c1aca2214\nTask: mimo-v2.6-rl/format-code-task-001382\nStarted: 2026-12-17 01:00:33.641270+00:00\nFinished: 2026-12-17 01:00:37.599127+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001382__396bb3f05e33'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001382__396bb3f05e33'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001461",
+      "log_id": "external-26-0-46dbfd18c2b04b73ba5449d84bc30797",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.844765778980218,
+      "eval_report": {
+        "trial_id": "31da9a64-57aa-415a-bdee-abdd176bdc92",
+        "trial_name": "f35c6d234a5d4eab89ad20fde179d6f9",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-26-0-46dbfd18c2b04b73ba5449d84bc30797/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-26-0-46dbfd18c2b04b73ba5449d84bc30797/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-26-0-46dbfd18c2b04b73ba5449d84bc30797/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001461__af20ccc5a642'",
+          "occurred_at": "2026-12-17T01:00:37.018598Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.090972Z",
+          "finished_at": "2026-12-17T01:00:39.036878Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.125971Z",
+            "finished_at": "2026-12-17T01:00:37.014673Z"
+          }
+        },
+        "stdout_tail": "Starting trial: f35c6d234a5d4eab89ad20fde179d6f9\nTask: format-code-task-001461\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: f35c6d234a5d4eab89ad20fde179d6f9\nTask: mimo-v2.6-rl/format-code-task-001461\nStarted: 2026-12-17 01:00:35.090972+00:00\nFinished: 2026-12-17 01:00:39.036878+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001461__af20ccc5a642'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001461__af20ccc5a642'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001537",
+      "log_id": "external-27-0-6fa3fbad7b954d68998c9aa2432da863",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.862378415069543,
+      "eval_report": {
+        "trial_id": "2c16edb7-be02-491a-b6c3-c4158eb17634",
+        "trial_name": "0269ad2d68b445b18b120cae85f92e96",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-27-0-6fa3fbad7b954d68998c9aa2432da863/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-27-0-6fa3fbad7b954d68998c9aa2432da863/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-27-0-6fa3fbad7b954d68998c9aa2432da863/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001537__6b01427e6028'",
+          "occurred_at": "2026-12-17T01:00:37.051775Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.107274Z",
+          "finished_at": "2026-12-17T01:00:39.067799Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.141890Z",
+            "finished_at": "2026-12-17T01:00:37.047821Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 0269ad2d68b445b18b120cae85f92e96\nTask: format-code-task-001537\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 0269ad2d68b445b18b120cae85f92e96\nTask: mimo-v2.6-rl/format-code-task-001537\nStarted: 2026-12-17 01:00:35.107274+00:00\nFinished: 2026-12-17 01:00:39.067799+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001537__6b01427e6028'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001537__6b01427e6028'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001597",
+      "log_id": "external-28-0-a8c91a4fde4b408488cb3b74738beb92",
+      "reward": 1.0,
+      "resolved": true,
+      "eval_completed": true,
+      "eval_execution_time": 59.481836211984046,
+      "eval_report": {
+        "trial_id": "6d9aeea3-4f94-4d55-a2bb-81a08ad3abc2",
+        "trial_name": "663fc09c189c4f4cb2d3e1d3e5b67119",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-28-0-a8c91a4fde4b408488cb3b74738beb92/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-28-0-a8c91a4fde4b408488cb3b74738beb92/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-28-0-a8c91a4fde4b408488cb3b74738beb92/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": {
+          "reward": 1.0
+        },
+        "exception": null,
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.120374Z",
+          "finished_at": "2026-12-17T01:01:33.690680Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.156910Z",
+            "finished_at": "2026-12-17T01:00:37.397627Z"
+          },
+          "agent_setup": {
+            "started_at": "2026-12-17T01:00:39.991567Z",
+            "finished_at": "2026-12-17T01:00:39.991623Z"
+          },
+          "agent_execution": {
+            "started_at": "2026-12-17T01:00:39.991679Z",
+            "finished_at": "2026-12-17T01:00:40.500151Z"
+          },
+          "verifier": {
+            "started_at": "2026-12-17T01:00:41.239882Z",
+            "finished_at": "2026-12-17T01:01:33.416866Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 663fc09c189c4f4cb2d3e1d3e5b67119\nTask: format-code-task-001597\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 663fc09c189c4f4cb2d3e1d3e5b67119\nTask: mimo-v2.6-rl/format-code-task-001597\nStarted: 2026-12-17 01:00:35.120374+00:00\nFinished: 2026-12-17 01:01:33.690680+00:00\nRewards: {'reward': 1.0}\n",
+        "stderr_tail": "",
+        "error": null
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001621",
+      "log_id": "external-29-0-d6a1330d881e4fdb8dae3e21696583b8",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8651194779668,
+      "eval_report": {
+        "trial_id": "028131b9-704c-4d30-99f6-91d6a5d40ff1",
+        "trial_name": "3e301db547204d22847ce25cb34401ef",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-29-0-d6a1330d881e4fdb8dae3e21696583b8/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-29-0-d6a1330d881e4fdb8dae3e21696583b8/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-29-0-d6a1330d881e4fdb8dae3e21696583b8/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001621__2ad0a7057416'",
+          "occurred_at": "2026-12-17T01:00:37.087715Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.137603Z",
+          "finished_at": "2026-12-17T01:00:39.099251Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.173932Z",
+            "finished_at": "2026-12-17T01:00:37.083722Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 3e301db547204d22847ce25cb34401ef\nTask: format-code-task-001621\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 3e301db547204d22847ce25cb34401ef\nTask: mimo-v2.6-rl/format-code-task-001621\nStarted: 2026-12-17 01:00:35.137603+00:00\nFinished: 2026-12-17 01:00:39.099251+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001621__2ad0a7057416'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001621__2ad0a7057416'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001757",
+      "log_id": "external-30-0-c0d402c6e08843ec8879cd22888adaf4",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.845879539963789,
+      "eval_report": {
+        "trial_id": "22502390-7cea-4936-bbd6-c5ec4f83c584",
+        "trial_name": "168f8f6cb73645ce8be87bc7131d6426",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-30-0-c0d402c6e08843ec8879cd22888adaf4/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-30-0-c0d402c6e08843ec8879cd22888adaf4/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-30-0-c0d402c6e08843ec8879cd22888adaf4/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001757__576b3f5e2b2e'",
+          "occurred_at": "2026-12-17T01:00:37.284393Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.340751Z",
+          "finished_at": "2026-12-17T01:00:39.302309Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.379946Z",
+            "finished_at": "2026-12-17T01:00:37.280542Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 168f8f6cb73645ce8be87bc7131d6426\nTask: format-code-task-001757\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 168f8f6cb73645ce8be87bc7131d6426\nTask: mimo-v2.6-rl/format-code-task-001757\nStarted: 2026-12-17 01:00:35.340751+00:00\nFinished: 2026-12-17 01:00:39.302309+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001757__576b3f5e2b2e'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001757__576b3f5e2b2e'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001975",
+      "log_id": "external-31-0-adab2d5938534bb39ec1987c759ec5d7",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8470680239843205,
+      "eval_report": {
+        "trial_id": "50c2044e-b831-4fe2-b13c-5f8959f35820",
+        "trial_name": "9dfe09696adb45078e2c002882c31141",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-31-0-adab2d5938534bb39ec1987c759ec5d7/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-31-0-adab2d5938534bb39ec1987c759ec5d7/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-31-0-adab2d5938534bb39ec1987c759ec5d7/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001975__f1e2e93a40c4'",
+          "occurred_at": "2026-12-17T01:00:37.331761Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.410749Z",
+          "finished_at": "2026-12-17T01:00:39.349873Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.450279Z",
+            "finished_at": "2026-12-17T01:00:37.327708Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 9dfe09696adb45078e2c002882c31141\nTask: format-code-task-001975\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 9dfe09696adb45078e2c002882c31141\nTask: mimo-v2.6-rl/format-code-task-001975\nStarted: 2026-12-17 01:00:35.410749+00:00\nFinished: 2026-12-17 01:00:39.349873+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001975__f1e2e93a40c4'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001975__f1e2e93a40c4'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-001980",
+      "log_id": "external-32-0-1576631633a94f259cd6eb26f94e4157",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.889615169959143,
+      "eval_report": {
+        "trial_id": "a10d7840-b6b0-43b7-b62b-f670d3a510b6",
+        "trial_name": "31f4208cefff4047b176df1cc0f27748",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-32-0-1576631633a94f259cd6eb26f94e4157/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-32-0-1576631633a94f259cd6eb26f94e4157/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-32-0-1576631633a94f259cd6eb26f94e4157/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-001980__a968ef013abb'",
+          "occurred_at": "2026-12-17T01:00:37.412661Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:35.442769Z",
+          "finished_at": "2026-12-17T01:00:39.428942Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:35.479167Z",
+            "finished_at": "2026-12-17T01:00:37.408649Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 31f4208cefff4047b176df1cc0f27748\nTask: format-code-task-001980\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 31f4208cefff4047b176df1cc0f27748\nTask: mimo-v2.6-rl/format-code-task-001980\nStarted: 2026-12-17 01:00:35.442769+00:00\nFinished: 2026-12-17 01:00:39.428942+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-001980__a968ef013abb'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-001980__a968ef013abb'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002037",
+      "log_id": "external-33-0-c08561ce885e451b816d7e8c7aa836e7",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.887074158061296,
+      "eval_report": {
+        "trial_id": "40386cdf-a5ed-422f-8abf-0910a6beb325",
+        "trial_name": "e80f0c92abfd4991be211f013a4bf977",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-33-0-c08561ce885e451b816d7e8c7aa836e7/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-33-0-c08561ce885e451b816d7e8c7aa836e7/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-33-0-c08561ce885e451b816d7e8c7aa836e7/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002037__5eba20d651cf'",
+          "occurred_at": "2026-12-17T01:00:40.469120Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:38.499111Z",
+          "finished_at": "2026-12-17T01:00:42.486389Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:38.540068Z",
+            "finished_at": "2026-12-17T01:00:40.465102Z"
+          }
+        },
+        "stdout_tail": "Starting trial: e80f0c92abfd4991be211f013a4bf977\nTask: format-code-task-002037\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: e80f0c92abfd4991be211f013a4bf977\nTask: mimo-v2.6-rl/format-code-task-002037\nStarted: 2026-12-17 01:00:38.499111+00:00\nFinished: 2026-12-17 01:00:42.486389+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002037__5eba20d651cf'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002037__5eba20d651cf'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002065",
+      "log_id": "external-34-0-36daf0cb77e84e2fa0aed75052edd2f5",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.89338417397812,
+      "eval_report": {
+        "trial_id": "91c60fe3-fe34-46dc-bd76-346827ca8508",
+        "trial_name": "2942aed3c03944a3a8e60ae6125227f6",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-34-0-36daf0cb77e84e2fa0aed75052edd2f5/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-34-0-36daf0cb77e84e2fa0aed75052edd2f5/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-34-0-36daf0cb77e84e2fa0aed75052edd2f5/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002065__040c7e58e975'",
+          "occurred_at": "2026-12-17T01:00:41.890931Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:39.931258Z",
+          "finished_at": "2026-12-17T01:00:43.909283Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:39.969170Z",
+            "finished_at": "2026-12-17T01:00:41.886899Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 2942aed3c03944a3a8e60ae6125227f6\nTask: format-code-task-002065\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 2942aed3c03944a3a8e60ae6125227f6\nTask: mimo-v2.6-rl/format-code-task-002065\nStarted: 2026-12-17 01:00:39.931258+00:00\nFinished: 2026-12-17 01:00:43.909283+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002065__040c7e58e975'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002065__040c7e58e975'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002127",
+      "log_id": "external-35-0-c6b25963ce914c39844e0fdbdce0ca3f",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.852859462960623,
+      "eval_report": {
+        "trial_id": "c0c394aa-81a3-4f07-968b-aab8f27e643a",
+        "trial_name": "22e5cfb628c14af382978d2c4fe17db2",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-35-0-c6b25963ce914c39844e0fdbdce0ca3f/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-35-0-c6b25963ce914c39844e0fdbdce0ca3f/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-35-0-c6b25963ce914c39844e0fdbdce0ca3f/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002127__d033e529acf6'",
+          "occurred_at": "2026-12-17T01:00:41.912769Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:39.983216Z",
+          "finished_at": "2026-12-17T01:00:43.928471Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:40.018572Z",
+            "finished_at": "2026-12-17T01:00:41.908830Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 22e5cfb628c14af382978d2c4fe17db2\nTask: format-code-task-002127\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 22e5cfb628c14af382978d2c4fe17db2\nTask: mimo-v2.6-rl/format-code-task-002127\nStarted: 2026-12-17 01:00:39.983216+00:00\nFinished: 2026-12-17 01:00:43.928471+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002127__d033e529acf6'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002127__d033e529acf6'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002135",
+      "log_id": "external-36-0-a92f25bf590c4935adb1dc9b5621dc12",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.873677468043752,
+      "eval_report": {
+        "trial_id": "cbd86a3c-5083-4075-9e2b-840f107ed1de",
+        "trial_name": "a2ebf5e1cf3d4af0b8696a88e4e4bb1c",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-36-0-a92f25bf590c4935adb1dc9b5621dc12/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-36-0-a92f25bf590c4935adb1dc9b5621dc12/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-36-0-a92f25bf590c4935adb1dc9b5621dc12/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002135__ed98151deee6'",
+          "occurred_at": "2026-12-17T01:00:41.938739Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:40.018963Z",
+          "finished_at": "2026-12-17T01:00:43.957289Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:40.058305Z",
+            "finished_at": "2026-12-17T01:00:41.934728Z"
+          }
+        },
+        "stdout_tail": "Starting trial: a2ebf5e1cf3d4af0b8696a88e4e4bb1c\nTask: format-code-task-002135\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: a2ebf5e1cf3d4af0b8696a88e4e4bb1c\nTask: mimo-v2.6-rl/format-code-task-002135\nStarted: 2026-12-17 01:00:40.018963+00:00\nFinished: 2026-12-17 01:00:43.957289+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002135__ed98151deee6'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002135__ed98151deee6'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002142",
+      "log_id": "external-37-0-855ec79d37ab40ea9cfe59604ac64570",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8850080880802125,
+      "eval_report": {
+        "trial_id": "b8c737e5-b0c5-48e0-ab23-c18b8b0d4ec6",
+        "trial_name": "7afd86695e914daa861a1aa0cdbd79a3",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-37-0-855ec79d37ab40ea9cfe59604ac64570/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-37-0-855ec79d37ab40ea9cfe59604ac64570/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-37-0-855ec79d37ab40ea9cfe59604ac64570/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002142__e21cb9098cf0'",
+          "occurred_at": "2026-12-17T01:00:42.162837Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:40.222339Z",
+          "finished_at": "2026-12-17T01:00:44.175990Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:40.264820Z",
+            "finished_at": "2026-12-17T01:00:42.158781Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 7afd86695e914daa861a1aa0cdbd79a3\nTask: format-code-task-002142\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 7afd86695e914daa861a1aa0cdbd79a3\nTask: mimo-v2.6-rl/format-code-task-002142\nStarted: 2026-12-17 01:00:40.222339+00:00\nFinished: 2026-12-17 01:00:44.175990+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002142__e21cb9098cf0'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002142__e21cb9098cf0'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002145",
+      "log_id": "external-38-0-aed4c3e354584d729824ce9734c9efa2",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.866188290994614,
+      "eval_report": {
+        "trial_id": "e93ce6c9-e9a8-4768-8ebc-43a1fe647319",
+        "trial_name": "b9dd0bed116b4aad8544a38ecdf2de94",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-38-0-aed4c3e354584d729824ce9734c9efa2/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-38-0-aed4c3e354584d729824ce9734c9efa2/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-38-0-aed4c3e354584d729824ce9734c9efa2/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002145__58f6362377f8'",
+          "occurred_at": "2026-12-17T01:00:42.206358Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:40.265083Z",
+          "finished_at": "2026-12-17T01:00:44.223990Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:40.300739Z",
+            "finished_at": "2026-12-17T01:00:42.202341Z"
+          }
+        },
+        "stdout_tail": "Starting trial: b9dd0bed116b4aad8544a38ecdf2de94\nTask: format-code-task-002145\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: b9dd0bed116b4aad8544a38ecdf2de94\nTask: mimo-v2.6-rl/format-code-task-002145\nStarted: 2026-12-17 01:00:40.265083+00:00\nFinished: 2026-12-17 01:00:44.223990+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002145__58f6362377f8'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002145__58f6362377f8'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002287",
+      "log_id": "external-39-0-1e81a870e02c4f7d87bc6bb146b4ecb6",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.861150862998329,
+      "eval_report": {
+        "trial_id": "4ef5b0d0-3bcd-4740-8dde-3712980f1118",
+        "trial_name": "ad86f5b3b68d4b4595a22f6aa012aca5",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-39-0-1e81a870e02c4f7d87bc6bb146b4ecb6/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-39-0-1e81a870e02c4f7d87bc6bb146b4ecb6/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-39-0-1e81a870e02c4f7d87bc6bb146b4ecb6/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002287__c13be0936b4f'",
+          "occurred_at": "2026-12-17T01:00:42.287560Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:40.331180Z",
+          "finished_at": "2026-12-17T01:00:44.303411Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:40.374560Z",
+            "finished_at": "2026-12-17T01:00:42.283566Z"
+          }
+        },
+        "stdout_tail": "Starting trial: ad86f5b3b68d4b4595a22f6aa012aca5\nTask: format-code-task-002287\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: ad86f5b3b68d4b4595a22f6aa012aca5\nTask: mimo-v2.6-rl/format-code-task-002287\nStarted: 2026-12-17 01:00:40.331180+00:00\nFinished: 2026-12-17 01:00:44.303411+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002287__c13be0936b4f'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002287__c13be0936b4f'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002294",
+      "log_id": "external-40-0-3a29ed6b1e684730803b5e1a0fcfff82",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.883552374085411,
+      "eval_report": {
+        "trial_id": "9f3ab695-e1dc-45fa-84ef-ee60e75da387",
+        "trial_name": "cdab12a4f8314a35b5b826e24e6de158",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-40-0-3a29ed6b1e684730803b5e1a0fcfff82/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-40-0-3a29ed6b1e684730803b5e1a0fcfff82/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-40-0-3a29ed6b1e684730803b5e1a0fcfff82/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002294__274737ed099a'",
+          "occurred_at": "2026-12-17T01:00:45.361023Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:43.388786Z",
+          "finished_at": "2026-12-17T01:00:47.379001Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:43.432654Z",
+            "finished_at": "2026-12-17T01:00:45.357046Z"
+          }
+        },
+        "stdout_tail": "Starting trial: cdab12a4f8314a35b5b826e24e6de158\nTask: format-code-task-002294\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: cdab12a4f8314a35b5b826e24e6de158\nTask: mimo-v2.6-rl/format-code-task-002294\nStarted: 2026-12-17 01:00:43.388786+00:00\nFinished: 2026-12-17 01:00:47.379001+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002294__274737ed099a'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002294__274737ed099a'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002299",
+      "log_id": "external-41-0-5d992d2d058c447fbe12665176e2675c",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.867243143962696,
+      "eval_report": {
+        "trial_id": "c3aeebd0-47c6-432b-9328-b2e9a9e6564c",
+        "trial_name": "8bec4592795c4d159a58c32ce55400c9",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-41-0-5d992d2d058c447fbe12665176e2675c/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-41-0-5d992d2d058c447fbe12665176e2675c/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-41-0-5d992d2d058c447fbe12665176e2675c/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002299__caad2468f718'",
+          "occurred_at": "2026-12-17T01:00:46.788132Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:44.843620Z",
+          "finished_at": "2026-12-17T01:00:48.806365Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:44.878798Z",
+            "finished_at": "2026-12-17T01:00:46.784106Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 8bec4592795c4d159a58c32ce55400c9\nTask: format-code-task-002299\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 8bec4592795c4d159a58c32ce55400c9\nTask: mimo-v2.6-rl/format-code-task-002299\nStarted: 2026-12-17 01:00:44.843620+00:00\nFinished: 2026-12-17 01:00:48.806365+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002299__caad2468f718'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002299__caad2468f718'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002312",
+      "log_id": "external-42-0-e3172d387c9e486aac709bcef66f1c43",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.950551717891358,
+      "eval_report": {
+        "trial_id": "4afda435-b43c-4e8b-bfce-b5a246bee27e",
+        "trial_name": "ff6be61c40684f84867962acf728289f",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-42-0-e3172d387c9e486aac709bcef66f1c43/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-42-0-e3172d387c9e486aac709bcef66f1c43/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-42-0-e3172d387c9e486aac709bcef66f1c43/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002312__87a9811f13a5'",
+          "occurred_at": "2026-12-17T01:00:46.869974Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:44.833103Z",
+          "finished_at": "2026-12-17T01:00:48.889114Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:44.870028Z",
+            "finished_at": "2026-12-17T01:00:46.865884Z"
+          }
+        },
+        "stdout_tail": "Starting trial: ff6be61c40684f84867962acf728289f\nTask: format-code-task-002312\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: ff6be61c40684f84867962acf728289f\nTask: mimo-v2.6-rl/format-code-task-002312\nStarted: 2026-12-17 01:00:44.833103+00:00\nFinished: 2026-12-17 01:00:48.889114+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002312__87a9811f13a5'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002312__87a9811f13a5'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002359",
+      "log_id": "external-43-0-e13a23463c6d4555b258b85108165e0d",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.965132673969492,
+      "eval_report": {
+        "trial_id": "29758e2c-5d24-443c-9690-98afd7a52a9f",
+        "trial_name": "9763224fd5cb4e7891a58002f59c9f11",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-43-0-e13a23463c6d4555b258b85108165e0d/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-43-0-e13a23463c6d4555b258b85108165e0d/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-43-0-e13a23463c6d4555b258b85108165e0d/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002359__283600fafd47'",
+          "occurred_at": "2026-12-17T01:00:46.949171Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:44.887603Z",
+          "finished_at": "2026-12-17T01:00:48.965440Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:44.921682Z",
+            "finished_at": "2026-12-17T01:00:46.945177Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 9763224fd5cb4e7891a58002f59c9f11\nTask: format-code-task-002359\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 9763224fd5cb4e7891a58002f59c9f11\nTask: mimo-v2.6-rl/format-code-task-002359\nStarted: 2026-12-17 01:00:44.887603+00:00\nFinished: 2026-12-17 01:00:48.965440+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002359__283600fafd47'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002359__283600fafd47'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002504",
+      "log_id": "external-44-0-f66512bb1f8e46c3a07d565331831be2",
+      "reward": 1.0,
+      "resolved": true,
+      "eval_completed": true,
+      "eval_execution_time": 13.479919541976415,
+      "eval_report": {
+        "trial_id": "4d005099-ae94-4fd3-b832-eb3de2ac9a87",
+        "trial_name": "7d29486e25114c2288d67ea75c694172",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-44-0-f66512bb1f8e46c3a07d565331831be2/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-44-0-f66512bb1f8e46c3a07d565331831be2/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-44-0-f66512bb1f8e46c3a07d565331831be2/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": {
+          "reward": 1.0
+        },
+        "exception": null,
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:45.081575Z",
+          "finished_at": "2026-12-17T01:00:57.676173Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:45.120615Z",
+            "finished_at": "2026-12-17T01:00:47.544878Z"
+          },
+          "agent_setup": {
+            "started_at": "2026-12-17T01:00:49.462164Z",
+            "finished_at": "2026-12-17T01:00:49.462256Z"
+          },
+          "agent_execution": {
+            "started_at": "2026-12-17T01:00:49.462352Z",
+            "finished_at": "2026-12-17T01:00:49.981351Z"
+          },
+          "verifier": {
+            "started_at": "2026-12-17T01:00:50.716738Z",
+            "finished_at": "2026-12-17T01:00:57.377633Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 7d29486e25114c2288d67ea75c694172\nTask: format-code-task-002504\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 7d29486e25114c2288d67ea75c694172\nTask: mimo-v2.6-rl/format-code-task-002504\nStarted: 2026-12-17 01:00:45.081575+00:00\nFinished: 2026-12-17 01:00:57.676173+00:00\nRewards: {'reward': 1.0}\n",
+        "stderr_tail": "",
+        "error": null
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002665",
+      "log_id": "external-45-0-590cc50a4d9444e6bd70a1be68b2804c",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8823975819395855,
+      "eval_report": {
+        "trial_id": "0527810c-a96a-430a-b69a-594dbbad3cdb",
+        "trial_name": "01a6b78220fb472abb1e0ab6edca02ff",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-45-0-590cc50a4d9444e6bd70a1be68b2804c/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-45-0-590cc50a4d9444e6bd70a1be68b2804c/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-45-0-590cc50a4d9444e6bd70a1be68b2804c/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002665__3ac547c573bd'",
+          "occurred_at": "2026-12-17T01:00:47.088680Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:45.130632Z",
+          "finished_at": "2026-12-17T01:00:49.106281Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:45.167993Z",
+            "finished_at": "2026-12-17T01:00:47.084683Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 01a6b78220fb472abb1e0ab6edca02ff\nTask: format-code-task-002665\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 01a6b78220fb472abb1e0ab6edca02ff\nTask: mimo-v2.6-rl/format-code-task-002665\nStarted: 2026-12-17 01:00:45.130632+00:00\nFinished: 2026-12-17 01:00:49.106281+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002665__3ac547c573bd'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002665__3ac547c573bd'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002677",
+      "log_id": "external-46-0-da5637fea59f4ef2a8855a183790d1e6",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.866954070981592,
+      "eval_report": {
+        "trial_id": "2cd20d32-2c27-4d77-9116-416c9e77b122",
+        "trial_name": "ea588a64538144218f4b3df54e02fa2c",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-46-0-da5637fea59f4ef2a8855a183790d1e6/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-46-0-da5637fea59f4ef2a8855a183790d1e6/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-46-0-da5637fea59f4ef2a8855a183790d1e6/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002677__a43d3b1da119'",
+          "occurred_at": "2026-12-17T01:00:47.161392Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:45.209760Z",
+          "finished_at": "2026-12-17T01:00:49.179254Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:45.249879Z",
+            "finished_at": "2026-12-17T01:00:47.157386Z"
+          }
+        },
+        "stdout_tail": "Starting trial: ea588a64538144218f4b3df54e02fa2c\nTask: format-code-task-002677\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: ea588a64538144218f4b3df54e02fa2c\nTask: mimo-v2.6-rl/format-code-task-002677\nStarted: 2026-12-17 01:00:45.209760+00:00\nFinished: 2026-12-17 01:00:49.179254+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002677__a43d3b1da119'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002677__a43d3b1da119'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002795",
+      "log_id": "external-47-0-0299114f09ef465fa5df7634fd4f6608",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.8533055919688195,
+      "eval_report": {
+        "trial_id": "02e6e503-3654-4f18-b01b-b153dcbfdc07",
+        "trial_name": "6982d78938cb492588ee99eea1a3fa45",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-47-0-0299114f09ef465fa5df7634fd4f6608/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-47-0-0299114f09ef465fa5df7634fd4f6608/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-47-0-0299114f09ef465fa5df7634fd4f6608/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002795__a7fa863d90df'",
+          "occurred_at": "2026-12-17T01:00:50.215810Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:48.276761Z",
+          "finished_at": "2026-12-17T01:00:52.234090Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:48.318648Z",
+            "finished_at": "2026-12-17T01:00:50.211832Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 6982d78938cb492588ee99eea1a3fa45\nTask: format-code-task-002795\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 6982d78938cb492588ee99eea1a3fa45\nTask: mimo-v2.6-rl/format-code-task-002795\nStarted: 2026-12-17 01:00:48.276761+00:00\nFinished: 2026-12-17 01:00:52.234090+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002795__a7fa863d90df'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002795__a7fa863d90df'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002796",
+      "log_id": "external-48-0-ac3dc12bff0240b7a7733729abbf4645",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.846663306001574,
+      "eval_report": {
+        "trial_id": "d22c5cb8-6d0f-4dda-b434-b597a844b78f",
+        "trial_name": "95966d937e0d4f6d9198ebfa37a5482d",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-48-0-ac3dc12bff0240b7a7733729abbf4645/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-48-0-ac3dc12bff0240b7a7733729abbf4645/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-48-0-ac3dc12bff0240b7a7733729abbf4645/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002796__969d8321f906'",
+          "occurred_at": "2026-12-17T01:00:51.629059Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:49.698621Z",
+          "finished_at": "2026-12-17T01:00:53.647037Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:49.739282Z",
+            "finished_at": "2026-12-17T01:00:51.625085Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 95966d937e0d4f6d9198ebfa37a5482d\nTask: format-code-task-002796\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 95966d937e0d4f6d9198ebfa37a5482d\nTask: mimo-v2.6-rl/format-code-task-002796\nStarted: 2026-12-17 01:00:49.698621+00:00\nFinished: 2026-12-17 01:00:53.647037+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002796__969d8321f906'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002796__969d8321f906'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002899",
+      "log_id": "external-49-0-f947f971be8341889888fd00735c57e4",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.850528646027669,
+      "eval_report": {
+        "trial_id": "f25e9259-1242-4fcb-bbff-97ccdf6b1ac2",
+        "trial_name": "e099f1611e354881a5e6bfd6dfc3b153",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-49-0-f947f971be8341889888fd00735c57e4/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-49-0-f947f971be8341889888fd00735c57e4/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-49-0-f947f971be8341889888fd00735c57e4/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002899__f6f5f96fb7e8'",
+          "occurred_at": "2026-12-17T01:00:51.742302Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:49.791982Z",
+          "finished_at": "2026-12-17T01:00:53.756964Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:49.830199Z",
+            "finished_at": "2026-12-17T01:00:51.738321Z"
+          }
+        },
+        "stdout_tail": "Starting trial: e099f1611e354881a5e6bfd6dfc3b153\nTask: format-code-task-002899\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: e099f1611e354881a5e6bfd6dfc3b153\nTask: mimo-v2.6-rl/format-code-task-002899\nStarted: 2026-12-17 01:00:49.791982+00:00\nFinished: 2026-12-17 01:00:53.756964+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002899__f6f5f96fb7e8'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002899__f6f5f96fb7e8'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-002918",
+      "log_id": "external-50-0-6147bb445e374020afd2d74cde4f7a83",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.84196107101161,
+      "eval_report": {
+        "trial_id": "d1f86b5c-9eec-45bc-97a2-9125d4757dcf",
+        "trial_name": "daa21efa739f46e38f08024b2b245ea8",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-50-0-6147bb445e374020afd2d74cde4f7a83/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-50-0-6147bb445e374020afd2d74cde4f7a83/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-50-0-6147bb445e374020afd2d74cde4f7a83/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-002918__e4f2adafa5a6'",
+          "occurred_at": "2026-12-17T01:00:51.792899Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:49.849842Z",
+          "finished_at": "2026-12-17T01:00:53.809636Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:49.887848Z",
+            "finished_at": "2026-12-17T01:00:51.788820Z"
+          }
+        },
+        "stdout_tail": "Starting trial: daa21efa739f46e38f08024b2b245ea8\nTask: format-code-task-002918\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: daa21efa739f46e38f08024b2b245ea8\nTask: mimo-v2.6-rl/format-code-task-002918\nStarted: 2026-12-17 01:00:49.849842+00:00\nFinished: 2026-12-17 01:00:53.809636+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-002918__e4f2adafa5a6'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-002918__e4f2adafa5a6'"
+      }
+    },
+    {
+      "instance_id": "mimo/format-code-task-003060",
+      "log_id": "external-51-0-91081a73106a4c9db9ae4fee324c1efb",
+      "reward": 0.0,
+      "resolved": false,
+      "eval_completed": false,
+      "eval_execution_time": 4.876305170007981,
+      "eval_report": {
+        "trial_id": "b4c82b84-2e5a-49b9-a0a8-b0799c519f70",
+        "trial_name": "126ff100120c4c0b82a05f53a42723b4",
+        "trial_uri": "file:///home/chushi/nop/results/mimo-full-nop-rerun/logs/external-51-0-91081a73106a4c9db9ae4fee324c1efb/harbor",
+        "trial_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-51-0-91081a73106a4c9db9ae4fee324c1efb/harbor",
+        "artifact_path": "/home/chushi/nop/results/mimo-full-nop-rerun/logs/external-51-0-91081a73106a4c9db9ae4fee324c1efb/harbor/artifacts",
+        "cli_exit_code": 0,
+        "rewards": null,
+        "exception": {
+          "exception_type": "SandboxException",
+          "exception_message": "404: tag 'default' does not exist for template 's-project-f962/format-code-task-003060__972583a0da7b'",
+          "occurred_at": "2026-12-17T01:00:51.986265Z"
+        },
+        "steps": null,
+        "timings": {
+          "started_at": "2026-12-17T01:00:50.019960Z",
+          "finished_at": "2026-12-17T01:00:54.004623Z",
+          "environment_setup": {
+            "started_at": "2026-12-17T01:00:50.060537Z",
+            "finished_at": "2026-12-17T01:00:51.982166Z"
+          }
+        },
+        "stdout_tail": "Starting trial: 126ff100120c4c0b82a05f53a42723b4\nTask: format-code-task-003060\nAgent: nop\nEnvironment: e2b\nTrials directory: /tmp/harbor-trials\n\nTrial completed!\nTrial name: 126ff100120c4c0b82a05f53a42723b4\nTask: mimo-v2.6-rl/format-code-task-003060\nStarted: 2026-12-17 01:00:50.019960+00:00\nFinished: 2026-12-17 01:00:54.004623+00:00\nError: SandboxException\nMessage: 404: tag 'default' does not exist for template \n's-project-f962/format-code-task-003060__972583a0da7b'\n",
+        "stderr_tail": "",
+        "error": "SandboxException: 404: tag 'default' does not exist for template 's-project-f962/format-code-task-003060__972583a0da7b'"
+      }
+    }
+  ]
+}

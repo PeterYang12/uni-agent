@@ -1,6 +1,6 @@
 # MiMoData Harbor datasets
 
-本目录说明如何使用两个筛选后的 Harbor Parquet 数据集，并提供下载、路径重写、NOP preflight 和模型推理脚本。
+本目录说明如何使用两个筛选后的 Harbor 数据集及其推理脚本。两个 Hugging Face 数据集仓库现在同时包含筛选后的 Parquet 索引和完整的过滤后 Harbor 任务目录（`tasks/<task_id>/`）。
 
 ## Datasets
 
@@ -18,12 +18,12 @@
 
 清洗说明：
 
-- Cyber 文件从 `out-cyber` 的 1000 个 `arvo_*` 任务中剔除与 CyberGym 重叠的 139 个数值 ID 后保留 861 条。此前在 422 条 out-cyber 任务上跑过 nop preflight，全部 `reward=0.0`、`resolved=false`；按修正后的 CyberGym 去重口径，其中 420 条仍属于非重叠目标。
+- Cyber 文件从 `out-cyber` 的 1000 个 `arvo_*` 任务中剔除与 CyberGym 重叠的 139 个数值 ID 后保留 861 条。
 - Code/terminal 文件从 `dyyyyyyyy/mimo-v26-rl-oss-code-terminal-harbor` 的 2762 条任务中剔除 3 条 nop 非预期 `resolved=true` 和 47 条重跑后仍 incomplete 的任务，保留 2712 条。这 2712 条均满足 nop 预期结果（`reward=0.0`、`resolved=false` 且评测正常完成）。
 
-> 注意：`task_path` 是 `HarborTask` 运行所需的主机绝对路径，指向包含 `task.toml` 的任务目录（Harbor CLI 通过 `harbor trial start --path <task_path>` 直接读取该目录）。上游 `uni_agent/tasks/harbor/preprocess.py` 和 `examples/dsv4_rl/prepare_data.py` 构建 Parquet 时都会写入本机/共享存储上的绝对路径；DSV4 recipe 约定使用 `/data/dataset/...`，并要求所有 Ray 节点挂载同一路径。
+> HF 上两个 Parquet 的 `metadata.task_path` 是相对占位路径 `tasks/<task_id>`，不能直接用于 `HarborTask` 运行。`HarborTask` 要求 `task_path` 是包含 `task.toml` 的任务目录的本机绝对路径，因此请使用官方 `python -m uni_agent.tasks.harbor.preprocess` 从下载后的 `tasks/` 目录重建 runtime Parquet（见第 3 节）。
 >
-> 为避免把构建机路径写进共享数据集，Hugging Face 上的这两个 Parquet 统一使用相对占位路径 `tasks/<task_id>`，且不包含任务文件本身（`task.toml`、`tests/`、`environment/` 等）。使用前必须先下载对应的原始 Harbor 任务目录，并用 `prepare_runtime_data.py` 把 `task_path` 重写到本地绝对路径；该脚本只重写路径并校验任务目录，不改变任务集合或行顺序。
+> 多节点 Ray 集群需要保证所有节点都能访问同一份任务目录（相同绝对路径或共享存储挂载），可参考 `docs/source/quickstart/harbor-integration.md`。
 
 ## 1. 安装环境
 
@@ -51,26 +51,18 @@ export E2B_DOMAIN=e2b.dev
 
 不要提交任何 API key 或 E2B key。
 
-## 2. 下载 Parquet 和原始 Harbor 任务
+## 2. 下载过滤后的数据集（Parquet + Harbor 任务目录）
 
-下载筛选后的 Parquet，以及对应版本的原始任务目录：
+两个 HF 仓库已经包含过滤后的 `tasks/<task_id>/`（`task.toml`、`instruction.md`、`tests/`、`environment/` 等）以及索引 Parquet：
 
 ```bash
-# 筛选后的 Parquet
-hf download AAANND/MIMO-CYBER-FILTERED harbor_tasks_mimo_cyber_861.parquet \
-  --repo-type dataset --local-dir examples/mimodata/data/filtered
+# Cyber 861 -> examples/mimodata/data/cyber
+hf download AAANND/MIMO-CYBER-FILTERED \
+  --repo-type dataset --local-dir examples/mimodata/data/cyber
 
-hf download AAANND/MIMO-SWE-TERMINAL harbor_tasks_mimo_code_clean_2712.parquet \
-  --repo-type dataset --local-dir examples/mimodata/data/filtered
-
-# 原始 Harbor 任务（用于提供 task.toml / tests / environment 等文件）
-hf download FineEnvs/MiMo-V2.6-RL-harbor-cyber \
-  --repo-type dataset --revision ec955722d3c104e2a5b87dc49c75cebc23e8737d \
-  --local-dir examples/mimodata/data/tasks/cyber
-
-hf download dyyyyyyyy/mimo-v26-rl-oss-code-terminal-harbor \
-  --repo-type dataset --revision 5c2daf06daf877894547b49ad06203dfa0e0be64 \
-  --local-dir examples/mimodata/data/tasks/code
+# Code/terminal 2712 -> examples/mimodata/data/code
+hf download AAANND/MIMO-SWE-TERMINAL \
+  --repo-type dataset --local-dir examples/mimodata/data/code
 ```
 
 也可以直接运行：
@@ -79,33 +71,33 @@ hf download dyyyyyyyy/mimo-v26-rl-oss-code-terminal-harbor \
 bash examples/mimodata/download_data.sh
 ```
 
-只想下载筛选后的 Parquet、不下载原始任务时使用 `FILTERED_ONLY=1`。原始任务数据集较大，请预留磁盘空间。
+Cyber 仓库约 23 MB，Code/terminal 仓库约 58 MB（压缩前），请预留磁盘空间。
 
-## 3. 生成本地可用的 runtime Parquet
+## 3. 用官方 preprocess 生成 runtime Parquet
 
-`prepare_runtime_data.py` 会把每行的 `extra_info.tools_kwargs.task.metadata.task_path` 改成 `<task_root>/tasks/<task_id>`（或 `<task_root>/<task_id>`），并校验每个任务目录下存在 `task.toml`：
+无论使用仓库里的索引 Parquet 还是直接扫描任务目录，运行前都需要生成带本机绝对 `task_path` 的 runtime Parquet。官方 preprocess 会递归扫描 `--task-root` 下的 `task.toml`，从 `instruction.md` 读取 prompt，并把每个任务的绝对路径写入 `metadata.task_path`：
 
 ```bash
-# Cyber 861
-python examples/mimodata/prepare_runtime_data.py \
-  --data-path examples/mimodata/data/filtered/harbor_tasks_mimo_cyber_861.parquet \
-  --task-root examples/mimodata/data/tasks/cyber \
-  --output examples/mimodata/data/runtime/harbor_tasks_mimo_cyber_861.runtime.parquet
+# Cyber 861（dataset_name 取 task-root 目录名 cyber，输出 harbor_cyber.parquet）
+python -m uni_agent.tasks.harbor.preprocess \
+  --task-root examples/mimodata/data/cyber \
+  --local-save-dir examples/mimodata/data/runtime
 
-# Code/terminal 2712
-python examples/mimodata/prepare_runtime_data.py \
-  --data-path examples/mimodata/data/filtered/harbor_tasks_mimo_code_clean_2712.parquet \
-  --task-root examples/mimodata/data/tasks/code \
-  --output examples/mimodata/data/runtime/harbor_tasks_mimo_code_clean_2712.runtime.parquet
+# Code/terminal 2712（输出 harbor_code.parquet）
+python -m uni_agent.tasks.harbor.preprocess \
+  --task-root examples/mimodata/data/code \
+  --local-save-dir examples/mimodata/data/runtime
 ```
 
-只检查任务目录是否齐全、不写文件：
+生成的文件：
+
+- `examples/mimodata/data/runtime/harbor_cyber.parquet`（861 行）
+- `examples/mimodata/data/runtime/harbor_code.parquet`（2712 行）
+
+官方 preprocess 只支持 `--max-instances N` 截取前 N 条（例如快速 pilot），不提供 task ID 过滤；筛选已在 HF 数据集中完成。运行后可用下载的索引 Parquet 中的 `task_id` 列核对任务集合：
 
 ```bash
-python examples/mimodata/prepare_runtime_data.py \
-  --data-path examples/mimodata/data/filtered/harbor_tasks_mimo_cyber_861.parquet \
-  --task-root examples/mimodata/data/tasks/cyber \
-  --output /tmp/unused.parquet --dry-run
+python -c "import pyarrow.parquet as pq; print(len(pq.read_table('examples/mimodata/data/runtime/harbor_cyber.parquet')))"
 ```
 
 ## 4. NOP preflight
@@ -114,18 +106,18 @@ nop 不调用模型，只验证任务环境和 verifier 能正常完成；每个
 
 ```bash
 # Cyber 861：先跑 1 条 pilot，再跑全量
-DATA_PATH=examples/mimodata/data/runtime/harbor_tasks_mimo_cyber_861.runtime.parquet \
+DATA_PATH=examples/mimodata/data/runtime/harbor_cyber.parquet \
 TASK_CONFIG=examples/mimodata/task_config_nop.yaml \
 LIMIT=1 CONCURRENCY=1 RUN_ID=cyber-nop-pilot \
 bash examples/mimodata/run_infer.sh
 
-DATA_PATH=examples/mimodata/data/runtime/harbor_tasks_mimo_cyber_861.runtime.parquet \
+DATA_PATH=examples/mimodata/data/runtime/harbor_cyber.parquet \
 TASK_CONFIG=examples/mimodata/task_config_nop.yaml \
 CONCURRENCY=10 RUN_ID=cyber-nop \
 bash examples/mimodata/run_infer.sh
 
 # Code/terminal 2712
-DATA_PATH=examples/mimodata/data/runtime/harbor_tasks_mimo_code_clean_2712.runtime.parquet \
+DATA_PATH=examples/mimodata/data/runtime/harbor_code.parquet \
 TASK_CONFIG=examples/mimodata/task_config_nop.yaml \
 CONCURRENCY=10 RUN_ID=code-nop \
 bash examples/mimodata/run_infer.sh
@@ -140,7 +132,7 @@ unset RAY_ADDRESS
 export NUM_WORKERS=1 RAY_USAGE_STATS_ENABLED=0
 
 python examples/inference/parallel_infer_api.py \
-  --data-path examples/mimodata/data/runtime/harbor_tasks_mimo_cyber_861.runtime.parquet \
+  --data-path examples/mimodata/data/runtime/harbor_cyber.parquet \
   --task-config examples/mimodata/task_config_nop.yaml \
   --base-url http://unused.invalid/v1 \
   --concurrency 10 \
@@ -158,14 +150,14 @@ export MODEL_NAME="openai/<served-model-name>"
 export MODEL_API_KEY_FILE=/path/to/model-api-key
 
 # Cyber 861 + claude-code
-DATA_PATH=examples/mimodata/data/runtime/harbor_tasks_mimo_cyber_861.runtime.parquet \
+DATA_PATH=examples/mimodata/data/runtime/harbor_cyber.parquet \
 TASK_CONFIG=examples/mimodata/task_config_claude_code.yaml \
 MODEL_BASE_URL="$MODEL_BASE_URL" MODEL_NAME="$MODEL_NAME" MODEL_API_KEY_FILE="$MODEL_API_KEY_FILE" \
 CONCURRENCY=10 RUN_ID=cyber-claude \
 bash examples/mimodata/run_infer.sh
 
 # Code/terminal 2712 + claude-code
-DATA_PATH=examples/mimodata/data/runtime/harbor_tasks_mimo_code_clean_2712.runtime.parquet \
+DATA_PATH=examples/mimodata/data/runtime/harbor_code.parquet \
 TASK_CONFIG=examples/mimodata/task_config_claude_code.yaml \
 MODEL_BASE_URL="$MODEL_BASE_URL" MODEL_NAME="$MODEL_NAME" MODEL_API_KEY_FILE="$MODEL_API_KEY_FILE" \
 CONCURRENCY=10 RUN_ID=code-claude \
@@ -180,8 +172,7 @@ bash examples/mimodata/run_infer.sh
 
 - `README.md`：本说明。
 - `setup_env.sh`：创建 CPU-only 的 Python 环境（Harbor + E2B + Ray + datasets + `hf` CLI）。
-- `download_data.sh`：下载筛选后的 Parquet 和原始 Harbor 任务数据集。
-- `prepare_runtime_data.py`：把 Parquet 里的 `task_path` 重写到本地任务目录并校验。
+- `download_data.sh`：下载两个包含过滤后 Harbor 任务目录的数据集仓库。
 - `run_infer.sh`：官方 `parallel_infer_api.py` 的启动脚本，支持 nop 和模型推理。
 - `task_config_nop.yaml`：nop preflight 配置。
 - `task_config_claude_code.yaml`：claude-code 推理配置。

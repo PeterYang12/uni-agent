@@ -9,30 +9,18 @@ if ! command -v hf >/dev/null 2>&1; then
   exit 2
 fi
 
-mkdir -p "${DATA_DIR}/filtered"
+mkdir -p "${DATA_DIR}"
 
+# Each dataset repo contains both the filtered parquet and tasks/<task_id>/ directories.
 hf download AAANND/MIMO-CYBER-FILTERED \
-  harbor_tasks_mimo_cyber_861.parquet \
   --repo-type dataset \
-  --local-dir "${DATA_DIR}/filtered"
+  --local-dir "${DATA_DIR}/cyber"
 
 hf download AAANND/MIMO-SWE-TERMINAL \
-  harbor_tasks_mimo_code_clean_2712.parquet \
   --repo-type dataset \
-  --local-dir "${DATA_DIR}/filtered"
-
-if [ "${FILTERED_ONLY:-0}" != "1" ]; then
-  mkdir -p "${DATA_DIR}/tasks/cyber" "${DATA_DIR}/tasks/code"
-
-  hf download FineEnvs/MiMo-V2.6-RL-harbor-cyber \
-    --repo-type dataset \
-    --revision ec955722d3c104e2a5b87dc49c75cebc23e8737d \
-    --local-dir "${DATA_DIR}/tasks/cyber"
-
-  hf download dyyyyyyyy/mimo-v26-rl-oss-code-terminal-harbor \
-    --repo-type dataset \
-    --revision 5c2daf06daf877894547b49ad06203dfa0e0be64 \
-    --local-dir "${DATA_DIR}/tasks/code"
-fi
+  --local-dir "${DATA_DIR}/code"
 
 echo "Downloaded data under ${DATA_DIR}"
+echo "Next, build runtime parquets with the official preprocessor:"
+echo "  python -m uni_agent.tasks.harbor.preprocess --task-root ${DATA_DIR}/cyber --local-save-dir ${DATA_DIR}/runtime"
+echo "  python -m uni_agent.tasks.harbor.preprocess --task-root ${DATA_DIR}/code --local-save-dir ${DATA_DIR}/runtime"

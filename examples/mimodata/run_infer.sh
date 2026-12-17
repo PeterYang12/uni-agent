@@ -5,7 +5,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 cd "${REPO_ROOT}"
 
-: "${DATA_PATH:?Set DATA_PATH to the runtime parquet produced by prepare_runtime_data.py}"
+: "${DATA_PATH:?Set DATA_PATH to the runtime parquet produced by python -m uni_agent.tasks.harbor.preprocess}"
 : "${TASK_CONFIG:?Set TASK_CONFIG to examples/mimodata/task_config_*.yaml}"
 
 MODEL_BASE_URL="${MODEL_BASE_URL:-http://unused.invalid/v1}"

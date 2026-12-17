@@ -94,11 +94,7 @@ python -m uni_agent.tasks.harbor.preprocess \
 - `examples/mimodata/data/runtime/harbor_cyber.parquet`（861 行）
 - `examples/mimodata/data/runtime/harbor_code.parquet`（2712 行）
 
-官方 preprocess 只支持 `--max-instances N` 截取前 N 条（例如快速 pilot），不提供 task ID 过滤；筛选已在 HF 数据集中完成。运行后可用下载的索引 Parquet 中的 `task_id` 列核对任务集合：
-
-```bash
-python -c "import pyarrow.parquet as pq; print(len(pq.read_table('examples/mimodata/data/runtime/harbor_cyber.parquet')))"
-```
+官方 preprocess 只支持 `--max-instances N` 截取前 N 条（例如快速 pilot），不提供 task ID 过滤；筛选已在 HF 数据集中完成。
 
 ## 4. NOP preflight
 

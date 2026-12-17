@@ -65,12 +65,6 @@ hf download AAANND/MIMO-SWE-TERMINAL \
   --repo-type dataset --local-dir examples/mimodata/data/code
 ```
 
-也可以直接运行：
-
-```bash
-bash examples/mimodata/download_data.sh
-```
-
 Cyber 仓库约 23 MB，Code/terminal 仓库约 58 MB（压缩前），请预留磁盘空间。
 
 ## 3. 用官方 preprocess 生成 runtime Parquet
@@ -168,7 +162,6 @@ bash examples/mimodata/run_infer.sh
 
 - `README.md`：本说明。
 - `setup_env.sh`：创建 CPU-only 的 Python 环境（Harbor + E2B + Ray + datasets + `hf` CLI）。
-- `download_data.sh`：下载两个包含过滤后 Harbor 任务目录的数据集仓库。
 - `run_infer.sh`：官方 `parallel_infer_api.py` 的启动脚本，支持 nop 和模型推理。
 - `task_config_nop.yaml`：nop preflight 配置。
 - `task_config_claude_code.yaml`：claude-code 推理配置。
